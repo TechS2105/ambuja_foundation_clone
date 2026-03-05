@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <link rel="stylesheet" href="/style/Trusted Partners/trusted_partners_logo_swiper.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+</head>
+<body>
+
+    <!-- Trusted Partners Logo Section -->
+    <div class="trusted-partners-logo-section">
+
+        <!-- Trusted Partners Inner Logo Section  -->
+        <div class="trusted-partners-inner-logo-section">
+
+            <!-- Swiper Section -->
+            <div class="trustedPartnersLogoSwiper trusted-partners-logo-swiper-section">
+
+                <!-- Swiper Wrapper Section -->
+                <div class="swiper-wrapper trusted-partners-logo-swiper-wrapper-section">
+
+                    <% trustedPartners.forEach((logo) => { %> 
+
+                        <!-- Swiper Slide Section -->
+                        <div class="swiper-slide trusted-partners-logo-swiper-slide-section">
+
+                            <img src="<%= logo.image %>" alt="<%= logo.altText %>">
+
+                        </div>
+                    
+                    <% }) %>
+
+                </div>
+
+            </div>
+
+            <!-- Swiper Pagination -->
+            <div id="swiper-pagination"></div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="/js/Trusted Partners/trusted_partners.js"></script>
+    
+</body>
+</html>

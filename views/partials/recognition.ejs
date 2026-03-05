@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style/Recognition/recognition.css">
+</head>
+<body>
+    
+    <!-- Recognition -->
+    <div class="recognition-section">
+
+        <!-- Title Section -->
+        <div class="recognition-title-section">
+
+            <h2> Recognition </h2>
+
+        </div>
+
+        <!-- Recognation Items -->
+        <div class="recognation-item-section">
+
+            <!-- Recognation Box -->
+            <% recognition.forEach((recognitionItem) => { %> 
+            
+                <div class="recognation-box">
+
+                    <!-- Image Box -->
+                    <div class="recognation-image-box">
+
+                        <img src="<%= recognitionItem.icon_image %>" alt="<%= recognitionItem.altText %>">
+
+                    </div>
+
+                    <!-- Title & Para Box -->
+                    <div class="recognation-title-para-box">
+
+                        <h3><%= recognitionItem.title %></h3>
+                        <p><%= recognitionItem.details %></p>
+
+                    </div>
+
+                </div>
+                
+            <% }) %>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

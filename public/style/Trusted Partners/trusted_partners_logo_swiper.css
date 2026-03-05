@@ -1,0 +1,93 @@
+*{
+
+    margin: 0;
+    padding: 0;
+
+}
+
+/** Logo Section */ 
+.trusted-partners-logo-section{
+
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+/** Inner Logo Section */
+.trusted-partners-logo-section > .trusted-partners-inner-logo-section{
+
+    width: 70%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+/** Swiper Section */
+.trusted-partners-inner-logo-section > .trusted-partners-logo-swiper-section{
+
+    width: 100%;
+    height: 80%;
+    overflow: hidden;
+
+}
+
+/** Swiper Wrapper Section */
+.trusted-partners-logo-swiper-section > .trusted-partners-logo-swiper-wrapper-section{
+
+    display: flex;
+
+}
+
+/** Swiper Slide Section */
+.trusted-partners-logo-swiper-wrapper-section > .trusted-partners-logo-swiper-slide-section{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.trusted-partners-logo-swiper-slide-section > img{
+
+    filter: grayscale();
+    width: 75%;
+    height: 75%;
+    object-fit: contain;
+
+}
+
+/** Swiper Pagination */
+.trusted-partners-inner-logo-section > #swiper-pagination{
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    height: 20%;
+
+}
+
+#swiper-pagination > .swiper-pagination-bullet{
+
+    background-color: var(--secondary-color);
+    width: 10px;
+    height: 10px;
+    opacity: 1;
+    transition: all 0.5s ease;
+
+}
+
+#swiper-pagination > .swiper-pagination-bullet-active{
+
+    background-color: var(--primary-color);
+    width: 20px;
+    height: 10px;
+    border-radius: 50px;
+
+}
+

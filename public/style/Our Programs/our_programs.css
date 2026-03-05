@@ -1,0 +1,162 @@
+*{
+
+    margin: 0;
+    padding: 0;
+
+}
+
+.our-programs{
+
+    width: 100%;
+    height: auto;
+
+}
+
+/** Title & Para Section */
+.our-programs > .title-para-section{
+
+    width: 100%;
+    height: 15rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+    padding-top: 70px;
+
+}
+
+.title-para-section > h2{
+
+    color: var(--third-color);
+    font-family: var(--secondary-font);
+    font-weight: 500;
+    font-size: 40px;
+
+}
+
+.title-para-section > p{
+
+    font-size: 25px;
+    width: 850px;
+    text-align: center;
+    font-family: var(--third-font);
+    font-weight: bold;
+    line-height: 35px;
+    letter-spacing: 1px;
+
+}
+
+/** Card Box Section */
+.our-programs > .card-box-section{
+
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+/** Inner Card Box Section */
+.card-box-section > .inner-card-box-section{
+
+    width: 1400px;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 0px 0px 100px 0px;
+
+}
+
+/** Card Box */
+.inner-card-box-section > .card-box{
+
+    width: 370px;
+    height: 550px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.card-box:nth-child(2), .card-box:nth-child(5){
+
+    flex-direction: column-reverse;
+
+}
+
+.card-box > .card-image-box{
+
+    width: 100%;
+    height: 50%;
+    overflow: hidden;
+
+}
+
+.card-image-box > img{
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+.card-box > .card-details-box{
+
+    width: 100%;
+    height: 50%;
+    background-color: var(--primary-color);
+
+}
+
+.card-details-box > h4{
+
+    margin-left: 40px;
+    color: var(--third-color);
+    font-family: var(--secondary-font);
+    font-size: 20px;
+    font-weight: 500;
+    padding-top: 30px;
+    margin-bottom: 20px;
+
+}
+
+.card-details-box > p{
+
+    margin-left: 40px;
+    width: 300px;
+    font-family: var(--primary-font-light);
+    line-height: 25px;
+    font-size: 17px;
+    font-weight: 600;
+
+}
+
+.card-box > .explore-button{
+
+    position: absolute;
+    top: 50%;
+    left: 80%;
+    transform: translate(-50%, -50%);
+    width: 70px;
+    height: 70px;
+    background-color: var(--primary-color);
+    box-shadow: 0px 0px 6px #292929;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+
+}
+
+.explore-button > i{
+
+    font-size: 25px;
+    color: #ffffff;
+
+}

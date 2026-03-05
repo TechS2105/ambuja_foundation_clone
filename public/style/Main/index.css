@@ -1,0 +1,57 @@
+*{
+
+    margin: 0;
+    padding: 0;
+
+}
+
+@font-face {
+    font-family: 'kohinoor-font';
+    src: url('../../fonts/Kohinoor\ Fonts/KohinoorLatin-Medium-BF63c76513dba4c.otf');
+}
+
+@font-face {
+    font-family: 'kohinoor-font-light';
+    src: url('../../fonts/Kohinoor\ Fonts/KohinoorLatin-Light-BF63c76513209af.otf');
+}
+
+@font-face {
+    font-family: 'core-circus-font';
+    src: url('../../fonts/Core-Circus/Core-Circus/Core\ Circus/Core Circus.otf');
+}
+
+@font-face {
+    font-family: 'livory-font';
+    src: url('../../fonts/Livory\ Font/fonnts.com-Livory-Regular.otf');
+}
+
+:root{
+
+    --primary-font: kohinoor-font;
+    --primary-font-light: kohinoor-font-light;
+    --secondary-font: core-circus-font;
+    --third-font: livory-font;
+    --primary-color: #FDB815;
+    --secondary-color: #ffffff;
+    --third-color: #CD4512;
+    --fourth-color: #FEF5DA;
+    --fifth-color: #817E79;
+    --sixth-color: #CECECE;
+    --seventh-color: #292929;
+    --eight-color: #737374;
+
+}
+
+body{
+
+    width: 100%;
+    height: 100%;
+
+}
+
+main{
+
+    width: 100%;
+    height: auto;
+
+}

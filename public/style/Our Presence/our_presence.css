@@ -1,0 +1,207 @@
+*{
+
+    margin: 0;
+    padding: 0;
+
+}
+
+.our-presence{
+
+    width: 100%;
+    height: auto;
+    padding: 100px 0px;
+    background-color: var(--fourth-color);
+
+}
+
+/** Title Section */
+.our-presence > .title-section{
+
+    width: 100%;
+    height: 8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.title-section > h2{
+
+    font-size: 40px;
+    font-family: var(--secondary-font);
+    font-weight: 500;
+
+}
+
+/** Map Section */
+.our-presence > .map-section{
+
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+/** District List Box */
+.map-section > .district-list-box{
+
+    width: 40%;
+    height: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+
+}
+
+.district-list-box > ul{
+
+    list-style-type: none;
+    padding-top: 20px;
+
+}
+
+.district-list-box ul > li{
+
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-family: var(--primary-font);
+    font-weight: bolder;
+    cursor: pointer;
+
+}
+
+.district-list-box ul li > i{
+
+    color: var(--primary-color);
+    font-size: 18px;
+    margin-left: -5px;
+
+}
+
+.district-list-box ul li:nth-child(1) > i{
+
+    transform: rotate(90deg);
+    color: var(--third-color);
+
+}
+
+/** Chhattisgarh Details */
+.district-list-box ul > .dist-details{
+
+    width: 330px;
+    height: 20rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    overflow: hidden;
+
+}
+
+.dist-details > p{
+
+    font-size: 19px;
+    line-height: 23px;
+    margin-bottom: 20px;
+    font-family: var(--primary-font-light);
+    font-weight: 550;
+
+}
+
+.dist-details > button{
+
+    width: 40px;
+    height: 40px;
+    border-radius: 50px;
+    background-color: var(--third-color);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border: none;
+    cursor: pointer;
+
+}
+
+.dist-details button a{
+
+    display: inline-flex;
+    text-decoration: none;
+
+}
+
+.dist-details button a > i{
+
+    color: var(--secondary-color);
+    font-size: 18px;
+
+}
+
+.district-list-box ul > .dist-details:not(:nth-child(2)){
+
+    height: 0rem;
+    opacity: 0;
+
+
+}
+
+/** Map Box */
+.map-section > .map-box{
+
+    width: 60%;
+    height: 100%;
+    overflow: hidden;
+
+}
+
+.map-box > svg{
+
+    fill: var(--fifth-color);
+    object-fit: cover;
+    width: 850px;
+    height: 850px;
+
+}
+
+
+.map-box > p{
+
+    font-family: var(--primary-font-light);
+    line-height: 20px;
+    width: 700px;
+    font-weight: 500;
+    font-size: 14px;
+    font-style: italic;
+
+}
+
+/** Chhattisgarh Toggle Style */
+.district-list-box ul > .chhattisgarh-toggle-box{
+
+    height: 0rem;
+    opacity: 0;
+
+}
+
+.district-list-box ul li:nth-child(1) > .chhattisgarh-toggle-icon{
+
+    transform: rotate(0deg);
+    color: var(--primary-color);
+
+}
+
+.district-list-box ul li > .other-toggle-icon{
+
+    transform: rotate(90deg);
+    color: var(--third-color);
+
+}
+
+/** Other Toggle Style */
+.district-list-box:not(:nth-child(2)) ul > .other-toggle-box{
+
+    height: 20rem;
+    opacity: 1;
+
+}

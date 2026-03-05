@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style/Decads Impact/decads_impact.css">
+</head>
+<body>
+    
+    <!-- Decads Impact -->
+    <div class="decads-impact-section">
+        
+        <% decades_significant_impact.forEach((decadesItem) => { %> 
+
+            <!-- Title -->
+            <div class="decads-impact-title">
+
+                <!-- Inner Title Section -->
+                <div class="decads-inner-title-section">
+
+                    <h2> <%= decadesItem.title %> </h2>
+                    <p> <%= decadesItem.para %> </p>
+
+                </div>
+
+            </div>
+
+            <!-- Timeline  -->
+            <div class="decads-timeline-section">
+                
+                <!-- Inner Timeline -->
+                <div class="decads-inner-timeline-section">
+
+                    <% if(decadesItem.timeline_details) { %> 
+
+                        <ul>
+
+                            <li><img src="<%= decadesItem.timeline_details[0].image %>" alt=""></li>
+                                    
+                                <!-- Right Content Section -->
+                                <div class="content-section">
+
+                                    <h4><%= decadesItem.timeline_details[0].title %></h4>
+                                    <p><%= decadesItem.timeline_details[0].para %></p>
+
+                                </div>
+
+                            <li><img src="<%= decadesItem.timeline_details[1].image %>" alt=""></li>
+
+                                <!-- Left Content Section -->
+                                <div class="content-section">
+
+                                    <h4><%= decadesItem.timeline_details[1].title %></h4>
+                                    <p><%= decadesItem.timeline_details[1].para %></p>
+
+                                </div>
+                                        
+                            <li><img src="<%= decadesItem.timeline_details[2].image %>" alt=""></li>
+
+                                <!-- Right Content Section -->
+                                <div class="content-section">
+
+                                    <h4><%= decadesItem.timeline_details[2].title %></h4>
+                                    <p><%= decadesItem.timeline_details[2].para %></p>
+
+                                </div>
+
+                            <li><img src="<%= decadesItem.timeline_details[3].image %>" alt=""></li>
+
+                                <!-- Left Content Section -->
+                                <div class="content-section">
+
+                                    <h4><%= decadesItem.timeline_details[3].title %></h4>
+                                    <p><%= decadesItem.timeline_details[3].para %></p>
+
+                                </div>
+
+                            <li><img src="<%= decadesItem.timeline_details[4].image %>" alt=""></li>
+
+                                <!-- Right Content Section -->
+                                <div class="content-section">
+
+                                    <h4><%= decadesItem.timeline_details[4].title %></h4>
+                                    <p><%= decadesItem.timeline_details[4].para %></p>
+
+                                </div>
+
+                        </ul>
+
+                    <% } %>
+
+                </div>
+                        
+            </div>
+                    
+        <% }) %>
+            
+    </div>
+        
+</body>
+</html>

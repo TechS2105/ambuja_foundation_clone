@@ -1,0 +1,262 @@
+*{
+
+    margin: 0;
+    padding: 0;
+
+}
+
+/** Decads Impact */
+.decads-impact-section{
+
+    width: 100%;
+    height: auto;
+    background-image: url('../../images/Decads\ Of\ Impact/decades_image.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 100px 0px;
+
+}
+
+/** Title */
+.decads-impact-section > .decads-impact-title{
+
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.decads-impact-section > .decads-inner-title-section{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.decads-inner-title-section > h2{
+
+    font-family: var(--secondary-font);
+    color: #ffffff;
+    font-size: 35px;
+    margin-bottom: 50px;
+    font-weight: 500;
+    text-align: center;
+
+}
+
+.decads-inner-title-section > p{
+
+    font-family: var(--third-font);
+    width: 850px;
+    text-align: center;
+    color: var(--secondary-color);
+    font-size: 25px;
+    letter-spacing: 1px;
+    font-weight: bold;
+
+}
+
+/** Timeline Section */
+.decads-impact-section > .decads-timeline-section{
+
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+
+}
+
+.decads-timeline-section > .decads-inner-timeline-section{
+
+    height: 100%;
+
+}
+
+.decads-inner-timeline-section > ul{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 50px;
+    list-style-type: none;
+    position: relative;
+
+}
+
+.decads-inner-timeline-section ul li > img{
+
+    object-fit: cover;
+
+}
+
+.decads-inner-timeline-section ul li:nth-child(3) > img{
+
+    margin-left: -50px;
+
+}
+
+.decads-inner-timeline-section ul li:nth-child(5)>img {
+
+    margin-left: 10px;
+
+}
+
+.decads-inner-timeline-section ul li:nth-child(7)>img {
+
+    margin-left: -50px;
+
+}
+
+.decads-inner-timeline-section ul li:nth-child(9)>img {
+
+    margin-left: 10px;
+
+}
+
+/** Right Content Section 1 */
+.decads-inner-timeline-section ul > .content-section:nth-child(2){
+
+    position: absolute;
+    top: -10px;
+    right: -300px;
+    font-size: 50px;
+
+}
+
+.content-section:nth-child(2) > h4{
+
+    width: 200px;
+    font-size: 30px;
+    font-family: var(--secondary-font);
+    color: var(--secondary-color);
+    line-height: 40px;
+    margin-bottom: 20px;
+    font-weight: 500;
+
+}
+
+.content-section:nth-child(2) > p{
+
+    color: var(--secondary-color);
+    font-family: var(--secondary-font);
+    font-size: 20px;
+
+}
+
+/** Left Content Section 1 */
+.decads-inner-timeline-section ul > .content-section:nth-child(4){
+
+    position: absolute;
+    top: 200px;
+    left: -300px;
+    text-align: right;
+
+}
+
+.content-section:nth-child(4) > h4{
+
+    color: var(--secondary-color);
+    font-family: var(--secondary-font);
+    font-size: 30px;
+    margin-bottom: 20px;
+    font-weight: 500;
+
+}
+
+.content-section:nth-child(4) > p{
+
+    color: var(--secondary-color);
+    font-family: var(--secondary-font);
+    width: 200px;
+    font-size: 20px;
+
+}
+
+/** Right Content Section 2 */
+.decads-inner-timeline-section ul > .content-section:nth-child(6){
+
+    position: absolute;
+    top: 400px;
+    right: -300px;
+
+}
+
+.content-section:nth-child(6) > h4{
+
+    font-size: 30px;
+    font-family: var(--secondary-font);
+    color: var(--secondary-color);
+    margin-bottom: 20px;
+
+}
+
+.content-section:nth-child(6) > p{
+
+    font-size: 20px;
+    font-family: var(--secondary-font);
+    color: var(--secondary-color);
+
+}
+
+/** Left Content Section 2 */
+.decads-inner-timeline-section ul > .content-section:nth-child(8){
+
+    position: absolute;
+    top: 570px;
+    left: -300px;
+    text-align: right;
+
+}
+
+.content-section:nth-child(8) > h4{
+
+    color: var(--secondary-color);
+    font-size: 30px;
+    font-family: var(--secondary-font);
+    margin-bottom: 20px;
+
+}
+
+.content-section:nth-child(8) > p{
+
+    color: var(--secondary-color);
+    font-size: 20px;
+    font-family: var(--secondary-font);
+    width: 200px;
+
+}
+
+/** Right Content Section 3 */
+.decads-inner-timeline-section ul > .content-section:nth-child(10){
+
+    position: absolute;
+    bottom: 20px;
+    right: -300px;
+
+}
+
+.content-section:nth-child(10) > h4{
+
+    font-family: var(--secondary-font);
+    color: var(--secondary-color);
+    font-size: 30px;
+    margin-bottom: 20px;
+
+}
+
+.content-section:nth-child(10) > p{
+
+    color: var(--secondary-color);
+    font-family: var(--secondary-font);
+    font-size: 20px;
+    width: 200px;
+
+}

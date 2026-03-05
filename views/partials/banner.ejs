@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style/Banner/banner.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+<body>
+    
+    <!-- Banner Swiper -->
+    <div class="swiper banner">
+
+        <!-- Banner Swiper Wrapper -->
+        <div class="swiper-wrapper banner-swiper-wrapper">
+
+            <!-- Banner Swiper Slide -->
+            <% banner.forEach((bannerItem) => { %> 
+            
+                <div class="swiper-slide banner-swiper-slide">
+
+                    <img src="<%= bannerItem.banner_image %>" alt="<%= bannerItem.banner_image_alttext %>">
+                    <h1><span><%= bannerItem.banner_image_text1 %></span><span><%= bannerItem.banner_image_text2 %></span><span><%= bannerItem.banner_image_text3 %></span></h1>
+
+                </div> 
+                
+            <% }) %>
+            
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="/js/Banner/banner.js"></script>
+
+</body>
+</html>

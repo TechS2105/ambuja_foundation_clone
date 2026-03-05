@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style/Our Presence/our_presence.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+    <!-- Our Presence -->
+    <div class="our-presence">
+
+        <!-- Title Section -->
+        <div class="title-section">
+
+            <h2> Our Presence </h2>
+
+        </div>
+
+        <!-- Map Section -->
+        <div class="map-section">
+
+            <!-- District List Box -->
+            <div class="district-list-box">
+
+                <!-- List Box -->
+                <ul>
+
+                    <% our_presence_api.forEach((presenceData) => { %> 
+                        
+                        <!-- District Details -->
+                        <li><%= presenceData.dist_name %> <i class="fa-solid fa-caret-right"></i> </li>
+
+                            <div class="dist-details">
+                                
+                                <p><%= presenceData.dist_details %></p>
+                                
+                                <button><a href="#"> <i class="fa-solid fa-arrow-right-long"></i> </a></button>
+                                
+                            </div> 
+                        
+                    <% }) %>    
+
+                </ul>
+
+            </div>
+
+            <!-- Map Box -->
+            <div class="map-box">
+
+                <!-- Map -->
+                <%- include('../partials/map.ejs') %>
+                <p>* Disclaimer: Map of India should not be used for navigation or legal purposes. It is intended as graphical element to
+                the design layout and does not warrant the Map or its features to be either spatially or temporally accurate or fit for
+                a particular use. Ambuja Cement Foundation do not claim the correctness or authenticity of the same.</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="/js/Our Presence/our_presence.js"></script>
+
+</body>
+</html>

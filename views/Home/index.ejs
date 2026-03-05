@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/images/Favicon/favicon.png">
+    <title>Ambuja Foundation – NGO in India working for rural development</title>
+    <link rel="stylesheet" href="/style/Main/index.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <%- include('../partials/header.ejs') %>
+
+    <!-- Main -->
+    <main>
+
+        <!-- Banner -->
+        <%- include('../partials/banner.ejs', {banner: banner}) %>
+
+        <!-- Our Approach -->
+        <%- include('../partials/our_approach.ejs', {our_approach_api: our_approach_api}) %>
+
+        <!-- Our Programs -->
+        <%- include('../partials/our_programs.ejs', {our_programs_api: our_programs_api}) %>
+
+        <!-- Our Presence -->
+        <%- include('../partials/our_presence.ejs') %>
+
+        <!-- Decades Of Significant Impact -->
+        <%- include('../partials/decads_impact.ejs') %>
+
+        <!-- Recognition -->
+        <%- include('../partials/recognition.ejs') %>
+
+        <!-- Trusted Partners -->
+        <%- include('../partials/trusted_partners.ejs') %>
+
+    </main>
+
+    <!-- Footer -->
+    <%- include('../partials/footer.ejs') %>
+    
+</body>
+</html>

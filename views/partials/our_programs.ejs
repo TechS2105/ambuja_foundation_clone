@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style/Our Programs/our_programs.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+    <!-- Our Programs -->
+    <div class="our-programs">
+
+        <!-- Title & Para Section -->
+        <div class="title-para-section">
+
+            <h2>Our Programs</h2>
+            <p>We take a 360-degree approach – because it takes more than one intervention to lift a family out of poverty and into
+            prosperity.</p>
+
+        </div>
+
+        <!-- Card Box Section -->
+        <div class="card-box-section">
+
+            <!-- Inner Card Box Section -->
+            <div class="inner-card-box-section">
+
+                <!-- Card Box -->
+                <% our_programs_api.forEach((our_programs_data) => { %> 
+                
+                    <div class="card-box">
+
+                        <!-- Image Box -->
+                        <div class="card-image-box">
+
+                            <img src="<%= our_programs_data.card_image %>" alt="<%= our_programs_data.card_image_alttext %>">
+
+                        </div>
+
+                        <!-- Details Box -->
+                        <div class="card-details-box">
+
+                            <h4> <%= our_programs_data.card_details[0].title %> </h4>
+                            <p> <%= our_programs_data.card_details[0].para %> </p>
+
+                        </div>
+
+                        <!-- Explore Button -->
+                        <div class="explore-button">
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </div>
+
+                    </div>
+                    
+                <% }) %>
+                
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="/js/Our Programs/our_programs.js"></script>
+
+</body>
+</html>

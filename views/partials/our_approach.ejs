@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="/style/Our Approach/our_approach.css">
+</head>
+<body>
+    
+    <!-- Our Approach -->
+    <div class="our-approach">
+
+        <% our_approach_api.forEach((our_approach_data) => { %> 
+        
+            <h2><%= our_approach_data.title %></h2>
+            <p><%= our_approach_data.para %></p>
+            <a href="#"><%= our_approach_data.button_text %><i class="fa-solid fa-arrow-right"></i></a>
+            
+        <% }) %>
+        
+
+    </div>
+
+</body>
+</html>
